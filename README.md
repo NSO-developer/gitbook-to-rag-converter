@@ -16,11 +16,15 @@ QUERY="What is Operational Data in CDB" make query
 ```
 
 ## API Usage
-1. Generate RAG Database. 
+1. Import Higher-level library
+```
+from lib.gitbook_to_rag_converter.langchain_markdown import save_vdb, query_vdb
+```
+2. Generate RAG Database. 
 ``` 
 save_vdb()
 ```
-2. Obtain information from RAG Database. while mode can be "max_marginal_relevance_search" or "similarity" while the default is "similarity"
+3. Obtain information from RAG Database. while mode can be "max_marginal_relevance_search" or "similarity" while the default is "similarity"
 ```
 data=query_vdb("What is Operational Data in CDB",mode="max_marginal_relevance_search",top_result=2)
 print(data)
