@@ -1,0 +1,8 @@
+resource/nso-gitbook
+resource/vectordb/*
+!resource/vectordb/.gitkeep
+logs/*
+!logs/.gitkeep
+*.pyc
+__pycache__/*
+config_test.json

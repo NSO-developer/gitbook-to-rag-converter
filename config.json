@@ -1,0 +1,6 @@
+{
+    "vdb_path":"resource/vectordb",
+    "markdown_path":"resource/nso-gitbook/",
+    "embedding_model":"sentence-transformers/all-mpnet-base-v2",
+    "doc_vers":["latest","6.4","6.3","6.2","6.1"]
+}
