@@ -18,7 +18,7 @@ QUERY="What is Operational Data in CDB" make query
 ## API Usage
 1. Import Higher-level library
 ```
-from lib.gitbook_to_rag_converter.langchain_markdown import save_vdb, query_vdb
+from gitbook_to_rag_converter.langchain_markdown import save_vdb, query_vdb
 ```
 2. Generate RAG Database. 
 ``` 
