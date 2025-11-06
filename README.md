@@ -31,7 +31,7 @@ config.json is the file that used to define how the API going to work. The varia
 * "vdb_path" - the location of RAG database
 * markdown_path" - The location of the gitbook (Recommend to keep this as it is)
 * "embedding_model" - What embedder will be used to populate RAG from Hugging Face
-* "doc_vers" - which NSO version OF Gitbook Documentation do you want to populate into RAG. latest means the main branch.
+* "doc_vers" - which NSO version of Gitbook Documentation do you want to populate into RAG. latest means the main branch.
 
 ```
 {
