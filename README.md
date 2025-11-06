@@ -42,6 +42,11 @@ config.json is the file that used to define how the API going to work. The varia
 }
 ```
 
+## Contribute
+Feels free to fork the repository and open PR if you have good idea on how we can improve.   
+ 
+Thank you. 
+
 
 ## License
 ```
