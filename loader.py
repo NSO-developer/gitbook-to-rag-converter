@@ -22,7 +22,7 @@ def find_markdown_files(directory,nso_ver=None):
                 path_level=markdown_path.split("/")
                 if len(path_level)>3 and "README" not in markdown_path:  #ignore README.md files
                     if nso_ver and nso_ver !="latest":
-                        url="https://nso-docs.cisco.com/guides/"+nso_ver+"/"+markdown_path.split("resource/nso-gitbook/")[1]
+                        url="https://nso-docs.cisco.com/guides/nso-"+nso_ver+"/"+markdown_path.split("resource/nso-gitbook/")[1]
                     else:
                         url="https://nso-docs.cisco.com/guides/"+markdown_path.split("resource/nso-gitbook/")[1]
                     #url=markdown_path.replace("resource/nso-gitbook/","https://nso-docs.cisco.com/guides/")
