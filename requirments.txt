@@ -4,7 +4,7 @@ langchain_core==0.3.33
 chromadb==0.6.3
 langgraph==0.5.3
 psutil
-"unstructured[md]"
+unstructured[md]
 nltk
 GitPython
 

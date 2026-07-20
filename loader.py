@@ -21,6 +21,8 @@ def find_markdown_files(directory,nso_ver=None):
                 markdown_path=os.path.join(root, file)
                 path_level=markdown_path.split("/")
                 if len(path_level)>3 and "README" not in markdown_path:  #ignore README.md files
+                    #https://nso-docs.cisco.com/guides/6.1/development/advanced-development/web-ui-development/json-rpc-api
+                    #https://nso-docs.cisco.com/guides/nso-6.1/development/advanced-development/web-ui-development/json-rpc-api
                     if nso_ver and nso_ver !="latest":
                         url="https://nso-docs.cisco.com/guides/nso-"+nso_ver+"/"+markdown_path.split("resource/nso-gitbook/")[1]
                     else:
